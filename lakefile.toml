@@ -1,0 +1,6 @@
+name = "doubao-nobel-van-dishoeck-interstellar-molecular-star-planet-formation-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
